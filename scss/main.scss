@@ -81,6 +81,7 @@ body {
 
 .care-container {
     padding-top: 48px;
+    // padding-bottom: 60px;
 }
 
 .care-image-container {
@@ -88,7 +89,18 @@ body {
     width: 368px;
 }
 
+.care-title-centre{
+    color: $community-title-color;
+    font-style: semibold;
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    margin-top: 5px;
+    text-align: center;
+}
+
 .care-text {
+    color: $community-grey;
     position: absolute;
     background: #F5F7FA;
     width: 80%;
@@ -99,13 +111,15 @@ body {
     text-align: center;
     padding: 45px;
     box-sizing: border-box;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
 }
 
 .care-image-wrapper {
     display: flex;
     align-items: center;
     justify-content: space-around;
-    padding: 50px 0px;
+    padding: 20px 0px;
+    margin-bottom: 60px;
 }
 
 .logo-list {
@@ -205,11 +219,11 @@ body {
     font-style: semibold;
     max-width: 40%;
     margin-top: 5%;
-    //font-size: 36px;
-    font-weight: 500;
+
 }
 
 .demo-centered-container{
+    background-color: #F5F7FA;
     font-size: 32px;
     display: flex;
     justify-content: center;
@@ -228,6 +242,68 @@ body {
     padding: 40px;
     //margin-left: 50%;
 }
+
+.banner-layout{
+    background-color: $bg-gray;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    padding-top:5%;
+    padding-bottom: 5%; 
+    
+}
+.banner-text-space{
+    width: 40%;
+
+}
+.banner-upper{
+    color: $community-title-color;
+    font-size: 64px;
+    font-weight: 600;
+    font-style: semibold;
+}
+.banner-upper-side{
+    color: #4CAF4F;
+    font-size: 64px;
+    font-weight: 600;
+    font-style: semibold;
+}
+.banner-lower{
+    color: $community-grey;
+    margin-top: 2%;
+    margin-bottom: 7%;
+}
+
+.slider{
+    background-color: $bg-gray;
+    padding-left: 50%;
+}
+.group1-layout{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    padding-left: 15%;
+    padding-right: 15%;
+}
+
+.text-section{
+    width: 60%;
+}
+
+.pixelgrade-upper{
+    color: $community-title-color;
+
+}
+.pixelgrade-lower{
+    color: $community-grey;
+    margin-top: 5%;
+    margin-bottom:7%;
+
+}
+
 
 .footer {
   background-color: $footer-color;
