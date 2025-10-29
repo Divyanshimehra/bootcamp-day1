@@ -198,7 +198,36 @@ body {
     margin-bottom: 2%;
 }
 
+.big-line{
+    color: #263238;
+    font-size: 64px;
+    font-weight: 600;
+    font-style: semibold;
+    max-width: 40%;
+    margin-top: 5%;
+    //font-size: 36px;
+    font-weight: 500;
+}
 
+.demo-centered-container{
+    font-size: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    flex-direction: column;
+    //padding: 80px 0;
+    gap: 30px;                 
+}
+.demo-button-container{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    padding: 40px;
+    //margin-left: 50%;
+}
 
 .footer {
   background-color: $footer-color;
